@@ -121,7 +121,7 @@ Searching the deep/dark web for sensitive information.
 
 ### Red team
 
-Testing for resiliece weaknesses and visibility gaps in a threat-centric fashion.
+Testing for resilience weaknesses and visibility gaps in a threat-centric fashion.
 
 * Asking about public information should be fine
 * Using an AI to develop a tool should be fine as long as you're asking it only to build off public information
